@@ -1,0 +1,16 @@
+gadgetbridge-src/
+
+band.ini
+data/
+logs/
+rewrite_ui.py
+.github/java-upgrade/
+
+__pycache__/
+*.pyc
+*.pyo
+*.log
+
+.env
+.env.*
+node_modules/
